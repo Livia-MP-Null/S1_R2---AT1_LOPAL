@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Banana"/>
+        <attribute name="authors" value="1DEVSESI46A"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-11 05:03:27 "/>
+        <attribute name="created" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjA3OzIwMjYtMDItMTM7IjAzOjA4OjQwICI7MjgxMA=="/>
+        <attribute name="edited" value="MURFVlNFU0k0NkE7RUNGUDUwN0QxMzE5NjA3OzIwMjYtMDMtMTE7IjA1OjAzOjI3ICI7NDsyOTIy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x" type="Real" array="False" size=""/>
+            <declare name="Y" type="Real" array="False" size=""/>
+            <output expression="&quot;valor de x&quot;" newline="True"/>
+            <input variable="x"/>
+            <output expression="&quot;valor de Y&quot;" newline="True"/>
+            <input variable="Y"/>
+            <output expression="(X+Y)/2" newline="True"/>
+        </body>
+    </function>
+    <function name="Banana" type="None" variable="">
+        <parameters/>
+        <body/>
+    </function>
+    <function name="depijama" type="None" variable="">
+        <parameters/>
+        <body/>
+    </function>
+    <function name="depijamas" type="None" variable="">
+        <parameters/>
+        <body/>
+    </function>
+</flowgorithm>
